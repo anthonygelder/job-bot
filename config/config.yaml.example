@@ -1,0 +1,91 @@
+# Copy to config/config.yaml and fill in your details. config.yaml is gitignored.
+
+search:
+  terms:
+    - "senior software engineer"
+    - "staff engineer Python"
+  locations:
+    - "San Francisco, CA"
+    - "Remote"
+  remote_only: false
+  max_results_per_platform: 50
+
+criteria:
+  min_relevance_score: 6.5
+  required_skills: ["Python", "AWS"]
+  preferred_skills: ["Kubernetes", "Go"]
+  exclude_companies: []
+  exclude_keywords: ["blockchain", "Web3", "sales engineer"]
+  seniority: ["senior", "staff", "principal"]
+  min_salary_usd: null
+  max_applications_per_day: 20
+
+platforms:
+  linkedin:
+    enabled: true
+    easy_apply_only: true
+  indeed:
+    enabled: true
+  greenhouse:
+    enabled: true
+    target_companies: []
+  lever:
+    enabled: true
+    target_companies: []
+  generic:
+    enabled: false
+    target_urls: []
+
+schedule:
+  discover_interval_hours: 6
+  digest_time: "07:00"
+  timezone: "America/Los_Angeles"
+
+applicant:
+  full_name: "Your Name"
+  email: "you@example.com"
+  phone: "+15555551234"
+  linkedin_url: "https://linkedin.com/in/yourprofile"
+  github_url: ""
+  portfolio_url: ""
+  location: "San Francisco, CA"
+  willing_to_relocate: false
+  work_authorization: "US Citizen"
+  resume_pdf_path: "config/resume.pdf"
+  resume_txt_path: "config/resume.txt"
+
+digest:
+  enabled: true
+  recipient_email: "you@example.com"
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+  smtp_username: "you@example.com"
+
+browser:
+  headless: true
+  user_data_dir: "data/browser_profile"
+  slow_mo_ms: 150
+  viewport_width: 1440
+  viewport_height: 900
+
+rate_limits:
+  linkedin:
+    page_delay_min: 8
+    page_delay_max: 20
+  indeed:
+    page_delay_min: 5
+    page_delay_max: 15
+  greenhouse:
+    page_delay_min: 3
+    page_delay_max: 8
+  lever:
+    page_delay_min: 3
+    page_delay_max: 8
+
+claude:
+  model_haiku: "claude-haiku-4-5"
+  model_sonnet: "claude-sonnet-4-6"
+  max_tokens_cover_letter: 1024
+  max_tokens_match: 256
+  temperature_cover_letter: 0.7
+  temperature_match: 0.1
